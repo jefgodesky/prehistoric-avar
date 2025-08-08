@@ -1,0 +1,13 @@
+{
+  "tasks": {
+    "extract": "deno run --allow-write extract.ts",
+    "renderCoastline": "deno run --allow-write coastline.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "@turf/center": "npm:@turf/center@^7.2.0",
+    "@turf/center-median": "npm:@turf/center-median@^7.2.0",
+    "d3-delaunay": "npm:d3-delaunay@^6.0.4",
+    "fast-csv": "npm:fast-csv@^5.0.5"
+  }
+}
